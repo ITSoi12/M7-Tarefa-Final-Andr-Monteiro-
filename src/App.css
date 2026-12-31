@@ -1,0 +1,47 @@
+.app {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: clamp(1rem, 4vw, 3rem);
+  background: #f5f7fb;
+  color: #17243a;
+}
+
+.app--dark {
+  background: #151b26;
+  color: #f0f3f8;
+  color-scheme: dark;
+}
+
+.app__header, .app section {
+  max-width: 64rem;
+  margin: 0 auto 2rem;
+}
+
+.app form, .filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: .75rem;
+}
+
+.app form label { width: 100%; }
+.app input, .app select, .app button {
+  font: inherit;
+  padding: .5rem .75rem;
+  border: 1px solid #8794a8;
+  border-radius: .4rem;
+}
+.app button { cursor: pointer; }
+.app button:disabled { cursor: wait; }
+.filters { border: 1px solid #8794a8; border-radius: .5rem; }
+.filters label { display: grid; gap: .25rem; }
+.show-list { display: grid; gap: .75rem; }
+.show-card {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+  border: 1px solid #8794a8;
+  border-radius: .6rem;
+}
+.show-card img { width: 5rem; height: auto; align-self: start; border-radius: .3rem; }
+.show-card h3 { margin-top: 0; }

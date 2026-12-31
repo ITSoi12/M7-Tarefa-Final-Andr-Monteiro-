@@ -1,6 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 
-const SEARCH_DELAY = 400;
 const REQUEST_TIMEOUT = 8000;
 
 function normalizeShow(item) {
